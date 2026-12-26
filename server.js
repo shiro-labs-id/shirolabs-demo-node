@@ -15,5 +15,5 @@ http.createServer(async (req, res) => {
       await c.end().catch(() => {});
     }
   }
-  res.end(`Halo dari Shirolabs. M6-CANARY-VERSION-J. DB: ${db}\n`);
+  res.end(`Halo dari Shirolabs. M6-PRODUCTION-VERSION-K. DB: ${db}\n`);
 }).listen(3000);
